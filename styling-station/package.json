@@ -1,0 +1,15 @@
+{
+  "name": "styling-station",
+  "version": "1.0.0",
+  "description": "Styling Station - Premium Salon Website",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
